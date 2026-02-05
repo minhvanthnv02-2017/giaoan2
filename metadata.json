@@ -1,0 +1,7 @@
+{
+  "name": "T.H -EDU: cố vấn giáo dục thông minh",
+  "description": "An advanced web application for teachers to automate lesson planning using AI. Upload textbooks to extract objectives, map digital competencies, and export formatted lesson plans.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
